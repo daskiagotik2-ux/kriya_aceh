@@ -1,0 +1,6 @@
+﻿@extends('layouts.admin')
+@section('page-title', 'Kategori produk')
+@section('admin-content')
+<div class="mb-5 flex justify-end"><a class="btn-primary px-5 py-3" href="{{ route('admin.categories.create') }}">+ Tambah kategori</a></div>
+<div class="overflow-x-auto rounded-2xl border border-border-subtle bg-surface-raised"><table class="w-full text-left text-sm"><thead class="bg-surface-muted text-xs uppercase text-ink-faint"><tr><th class="p-4">Nama</th><th class="p-4">Slug</th><th class="p-4">Jumlah produk</th><th class="p-4">Aksi</th></tr></thead><tbody class="divide-y divide-border-subtle">@forelse($categories as $category)<tr><td class="p-4 font-semibold">{{ $category->name }}</td><td class="p-4">{{ $category->slug }}</td><td class="p-4">{{ $category->products_count }}</td><td class="p-4"><div class="flex gap-3"><a class="font-semibold text-brand" href="{{ route('admin.categories.edit', $category) }}">Edit</a><form method="POST" action="{{ route('admin.categories.destroy', $category) }}" data-confirm="{{ __('ui.confirm_remove_category') }}">@csrf @method('DELETE')<button class="font-semibold text-red-700">Hapus</button></form></div></td></tr>@empty<tr><td colspan="4" class="p-8 text-center text-ink-faint">{{ __('ui.empty_categories') }}</td></tr>@endforelse</tbody></table></div><x-pagination :paginator="$categories" />
+@endsection

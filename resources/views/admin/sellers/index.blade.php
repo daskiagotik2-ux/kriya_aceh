@@ -1,0 +1,5 @@
+﻿@extends('layouts.admin')
+@section('page-title', 'Verifikasi penjual')
+@section('admin-content')
+<div class="overflow-x-auto rounded-2xl border border-border-subtle bg-surface-raised"><table class="w-full min-w-[700px] text-left text-sm"><thead class="bg-surface-muted text-xs uppercase text-ink-faint"><tr><th class="p-4">Toko</th><th class="p-4">Pemilik</th><th class="p-4">Lokasi</th><th class="p-4">Status</th><th class="p-4"></th></tr></thead><tbody class="divide-y divide-border-subtle">@forelse($sellers as $seller)<tr><td class="p-4 font-semibold">{{ $seller->shop_name }}</td><td class="p-4">{{ $seller->user->name }}<span class="block text-xs text-ink-faint">{{ $seller->user->email }}</span></td><td class="p-4">{{ $seller->city }}</td><td class="p-4 capitalize">{{ $seller->status }}</td><td class="p-4"><a class="font-semibold text-brand" href="{{ route('admin.sellers.show', $seller) }}">Tinjau</a></td></tr>@empty<tr><td colspan="5" class="p-8 text-center text-ink-faint">Belum ada pendaftaran.</td></tr>@endforelse</tbody></table></div><x-pagination :paginator="$sellers" />
+@endsection

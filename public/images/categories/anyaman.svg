@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#EDDBBD"/><stop offset="1" stop-color="#C09A4E"/></linearGradient><pattern id="weave" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 8h32M0 24h32" stroke="#6A3326" stroke-width="8"/><path d="M8 0v32M24 0v32" stroke="#FBEDD0" stroke-width="8"/></pattern></defs>
+  <rect width="640" height="400" fill="url(#bg)"/><circle cx="500" cy="90" r="115" fill="#FBEDD0" opacity=".3"/>
+  <path d="M150 140h350l-28 190H178z" fill="#56231A"/><path d="M166 154h318l-23 160H189z" fill="url(#weave)"/>
+  <path d="M208 141c8-100 230-100 238 0" fill="none" stroke="#6A3326" stroke-width="19"/><path d="M216 139c12-75 210-75 222 0" fill="none" stroke="#D3AE5E" stroke-width="8"/>
+  <path d="M0 346c140-38 267 37 410 0s174-20 230 1v53H0z" fill="#FBEDD0" opacity=".38"/>
+</svg>

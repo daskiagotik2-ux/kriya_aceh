@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#FBF4E6"/><stop offset="1" stop-color="#D9C2A1"/></linearGradient><pattern id="stitch" width="58" height="58" patternUnits="userSpaceOnUse"><path d="m29 4 25 25-25 25L4 29z" fill="none" stroke="#C09A4E" stroke-width="4"/><path d="M29 12v34M12 29h34" stroke="#FBEDD0" stroke-width="3"/><circle cx="29" cy="29" r="5" fill="#A6342A"/></pattern></defs>
+  <rect width="640" height="400" fill="url(#bg)"/><rect x="80" y="36" width="480" height="328" rx="34" fill="#311C0B"/><rect x="100" y="56" width="440" height="288" rx="23" fill="url(#stitch)"/>
+  <path d="M0 326c120-38 227 24 343 0s205-32 297 0v74H0z" fill="#311C0B" opacity=".16"/><circle cx="320" cy="200" r="68" fill="none" stroke="#FBEDD0" stroke-width="5" opacity=".7"/>
+</svg>

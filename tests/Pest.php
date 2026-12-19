@@ -1,5 +1,6 @@
 <?php
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 /*
@@ -14,7 +15,7 @@ use Tests\TestCase;
 */
 
 pest()->extend(TestCase::class)
- // ->use(Illuminate\Foundation\Testing\RefreshDatabase::class)
+    ->use(RefreshDatabase::class)
     ->in('Feature');
 
 /*
@@ -46,4 +47,18 @@ expect()->extend('toBeOne', function () {
 function something()
 {
     // ..
+}
+
+function checkoutAddressPayload(int $sellerId, string $city = 'Banda Aceh'): array
+{
+    return [
+        'buyer_name' => 'Pembeli Checkout',
+        'shipping_province' => 'Aceh',
+        'shipping_city' => $city,
+        'shipping_district' => 'Baiturrahman',
+        'shipping_village' => 'Peunayong',
+        'shipping_postal_code' => '23116',
+        'shipping_method' => [$sellerId => 'regular'],
+        'courier' => [$sellerId => 'JNE'],
+    ];
 }

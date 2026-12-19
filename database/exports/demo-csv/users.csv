@@ -1,0 +1,7 @@
+﻿"id","name","email","created_at","updated_at","phone","address","role"
+"1","Admin Kriya Aceh","admin@kriyaaceh.test","CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","081234567890","Banda Aceh","admin"
+"2","Cut Aisyah","penjual1@kriyaaceh.test","CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","6281234567890","Banda Aceh","seller"
+"3","Teuku Rahmat","penjual2@kriyaaceh.test","CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","6281234567891","Pidie","seller"
+"4","Siti Rahma","penjual3@kriyaaceh.test","CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","6281234567892","Takengon","seller"
+"5","Nadia Pembeli","pembeli1@kriyaaceh.test","CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","081234560000","Banda Aceh","buyer"
+"6","Rizky Pembeli","pembeli2@kriyaaceh.test","CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","081234560000","Banda Aceh","buyer"
