@@ -38,7 +38,9 @@ jobs:
         run: npm ci
 
       - name: Prepare application key
-        run: php artisan key:generate
+        run: |
+          cp .env.example .env
+          php artisan key:generate
 
       - name: Check PHP formatting
         run: vendor/bin/pint --test
